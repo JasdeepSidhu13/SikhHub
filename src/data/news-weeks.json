@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-w49",
+    "start": "2026-11-30",
+    "label": "Week of 30 November 2026",
+    "kicker": "Gurpurab",
+    "summary": "Punjab Govt to hold 650th Parkash Purab Kirtan Samagan in Varansi on Nov 29 The desk’s other four are the live Sikh record around it.",
+    "items": [
+      {
+        "id": "punjab-govt-to-hold-650th-parkash-purab-kirtan-s-2026",
+        "kind": "issue",
+        "date": "28 November 2026",
+        "headline": "Punjab Govt to hold 650th Parkash Purab Kirtan Samagan in Varansi on Nov 29",
+        "dek": "Punjab Govt to hold 650th Parkash Purab Kirtan Samagan in Varansi on Nov 29. Sourced from Babushahi.com. Open the original.",
+        "source": "Babushahi.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45Zk9yOWJZYW9aV1hhbEd0QlRyV203cTVFc2Z4THVtcGdBYXludWs2YUtlT3cweDVtQkZCTmVVWTZRSGdpTGN1RWtvNUVDeTFnVHllWHRlM2dYYy1SYVE?oc=5",
+        "image": "/media/harmandir.jpg",
+        "imageAlt": "Sri Harmandir Sahib at night, Amritsar"
+      },
+      {
+        "id": "barnala-mp-rajinder-gupta-celebrates-sri-guru-na-2026",
+        "kind": "issue",
+        "date": "29 November 2026",
+        "headline": "Barnala: MP Rajinder Gupta Celebrates Sri Guru Nanak Dev Ji’s Prakash Purab with Devotees; Prays for Punjab’s Peace, Prosperity and Well-being",
+        "dek": "Barnala: MP Rajinder Gupta Celebrates Sri Guru Nanak Dev Ji’s Prakash Purab with Devotees; Prays for Punjab’s Peace, Prosperity and Well-being. Sourced from Babushahi.com. Open the original.",
+        "source": "Babushahi.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qcm5sZDZDMVJBX3dDNFBwamlPQTliN3RoLTlkQXZuY2dVNWY3TXMwUGFOampuRnotV1ZKNGtwMkNPYk4tS3lCdHpxZ2l1OXBrZU1PNHNac0F2Zl9DQ1E?oc=5",
+        "image": "/media/harmandir.jpg",
+        "imageAlt": "Sri Harmandir Sahib at night, Amritsar"
+      },
+      {
+        "id": "eight-cadets-from-mohali-institute-graduate-from-2026",
+        "kind": "issue",
+        "date": "30 November 2026",
+        "headline": "Eight cadets from Mohali institute graduate from NDA, training wings",
+        "dek": "In addition, two other cadets of the institute also graduated from the Cadet Training Wings (CTWs) of the technical entry scheme (TES), taking Punjab’s tally to eight graduates set to become officers.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/eight-cadets-from-mohali-institute-graduate-from-nda-training-wings-101795982369268.html",
+        "image": "/media/nishan-harmandir.jpg",
+        "imageAlt": "Nishan Sahib at Sri Harmandir Sahib, Amritsar"
+      },
+      {
+        "id": "chandigarh-mc-polls-bjp-congress-trade-barbs-ove-2026",
+        "kind": "issue",
+        "date": "30 November 2026",
+        "headline": "Chandigarh MC polls: BJP, Congress trade barbs over SC certificate row",
+        "dek": "Matter listed for hearing in Punjab and Haryana high court on Monday; just a day before nominations for the municipal corporation (MC) elections were to start, the state election commission clarified that only bona fide SC certificates issued by the UT administration to residents belonging to 36 notified castes would be valid for those seeking to contest from SC-reserved wards.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarh-mc-polls-bjp-congress-trade-barbs-over-sc-certificate-row-101795981169390.html",
+        "image": "/media/nishan-harmandir.jpg",
+        "imageAlt": "Nishan Sahib at Sri Harmandir Sahib, Amritsar"
+      },
+      {
+        "id": "guru-ravidas-650th-parkash-purb-punjab-to-hold-f-2026",
+        "kind": "issue",
+        "date": "30 November 2026",
+        "headline": "Guru Ravidas 650th Parkash Purb: Punjab to hold four shobha yatras",
+        "dek": "A delegation of Punjab ministers, including Harpal Singh Cheema and others, reaches Varanasi to take part in celebrations",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/guru-ravidas-650th-parkash-purb-punjab-to-hold-four-shobha-yatras-101795980449515.html",
+        "image": "/media/harmandir.jpg",
+        "imageAlt": "Sri Harmandir Sahib at night, Amritsar"
+      }
+    ]
+  },
+  {
     "id": "2026-w48",
     "start": "2026-11-23",
     "label": "Week of 23 November 2026",
@@ -27,7 +91,9 @@
         "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-over-2k-sikh-pilgrims-reach-pak-for-guru-nanak-s-birth-anniversary-101795368068917.html",
         "image": "/media/gurdwaras/nankana.jpg",
         "imageAlt": "Gurdwara Janam Asthan, Nankana Sahib, at dusk",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "kartarpur-shut-gurpurab-2026",
@@ -39,7 +105,9 @@
         "url": "https://timesofindia.indiatimes.com/city/chandigarh/gargaj-leads-sikh-jatha-to-pak-urges-govt-to-open-kartarpur-corridor/articleshow/136081302.cms",
         "image": "/media/gurdwaras/kartarpur.jpg",
         "imageAlt": "Gurdwara Darbar Sahib Kartarpur, Guru Nanak’s last home",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "nankana-visa-delay-2026",
@@ -51,7 +119,9 @@
         "url": "https://www.tribuneindia.com/news/india/500-pilgrims-miss-jatha-to-nankana-sahib-as-pak-delays-visa-delivery/",
         "image": "/media/jaito-jatha.jpg",
         "imageAlt": "A Sikh jatha taking blessing at the Akal Takht, about 1924",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "satkar-act-talks-2026",
@@ -105,7 +175,9 @@
         "url": "https://www.hindustantimes.com/cities/chandigarh-news/pak-issues-visas-to-over-3k-sikh-pilgrims-101795202132634.html",
         "image": "/media/gurdwaras/nankana.jpg",
         "imageAlt": "Gurdwara Janam Asthan, Nankana Sahib, at dusk",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "kartarpur-still-shut",
@@ -117,7 +189,9 @@
         "url": "https://timesofindia.indiatimes.com/city/amritsar/kartarpur-corridor-may-reopen-when-border-situation-improves-indicates-bjp-leader/articleshow/135961373.cms",
         "image": "/media/gurdwaras/kartarpur.jpg",
         "imageAlt": "Gurdwara Darbar Sahib Kartarpur, Guru Nanak’s last home",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "dhami-sixth-term",
@@ -129,7 +203,9 @@
         "url": "https://indianexpress.com/article/cities/chandigarh/harjinder-singh-dhami-re-elected-sgpc-president-sixth-term-10971966/",
         "image": "/media/akal-takht.jpg",
         "imageAlt": "The Akal Takht and Sri Harmandir Sahib, Amritsar",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       }
     ]
   },
@@ -150,7 +226,9 @@
         "url": "https://www.tribuneindia.com/news/amritsar/scars-of-84-riots-still-fresh-justice-yet-to-be-delivered-sgpc-chief/",
         "image": "/media/1984-witnesses.jpg",
         "imageAlt": "Widows of Sikhs killed in Delhi during the 1984 Sikh genocide",
-        "themeIds": ["november-1984"]
+        "themeIds": [
+          "november-1984"
+        ]
       },
       {
         "id": "bandi-chhor-2026",
@@ -162,7 +240,9 @@
         "url": "https://www.hindustantimes.com/cities/chandigarh-news/on-bandi-chhor-divas-akal-takht-jathedar-calls-for-panthic-unity-release-of-sikh-prisoners-101794224877880.html",
         "image": "/media/harmandir.jpg",
         "imageAlt": "Sri Harmandir Sahib at night, Amritsar",
-        "themeIds": ["shrine-control"]
+        "themeIds": [
+          "shrine-control"
+        ]
       },
       {
         "id": "zakhm-84-survivors",
@@ -174,7 +254,9 @@
         "url": "https://timesofindia.indiatimes.com/city/chandigarh/bjp-meet-on-1984-riots-questions-justice-delay-challenges-rahul/articleshow/135550830.cms",
         "image": "/media/ensaaf-mother.jpg",
         "imageAlt": "A Sikh woman in Punjab holding a painted portrait of a disappeared relative",
-        "themeIds": ["november-1984"]
+        "themeIds": [
+          "november-1984"
+        ]
       }
     ]
   }
