@@ -1,5 +1,72 @@
 [
   {
+    "id": "2026-w50",
+    "start": "2026-12-07",
+    "label": "Week of 7 December 2026",
+    "kicker": "News",
+    "summary": "Kartarpur is still shut. The Satkar Act did not move. Bhai Amritpal Singh was told Parliament is his duty, then left in Dibrugarh. The Takht reached Geelong. A gurdwara closed in 1947 opened in Gujranwala.",
+    "items": [
+      {
+        "id": "kartarpur-locked-dec-2026",
+        "kind": "issue",
+        "date": "1 December 2026",
+        "headline": "Kartarpur is still a locked corridor. The Jathedar is home.",
+        "dek": "Giani Kuldeep Singh Gargaj came back through Attari–Wagah on 1 December, after sitting at Nankana Sahib for Guru Nanak’s 557th Parkash. A Pakistani federal minister, he said, was ready to reopen the Kartarpur corridor. He asked India to match that. The visa-free walk to Guru Nanak’s last home has been closed since May 2025. The jatha reached Kartarpur by road. The short walk is still a file.",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/pakistani-minister-favours-reopening-kartarpur-corridor-akal-takht-jathedar/articleshow/136306825.cms",
+        "image": "/media/gurdwaras/kartarpur.jpg",
+        "imageAlt": "Gurdwara Darbar Sahib Kartarpur, Guru Nanak’s last home",
+        "themeIds": ["shrine-control"]
+      },
+      {
+        "id": "satkar-act-anandpur-2026",
+        "kind": "institution",
+        "date": "1 December 2026",
+        "headline": "Five hours at Anandpur Sahib. The Satkar Act did not move.",
+        "dek": "The Akal Takht’s expert panel and Punjab’s committee sat together for the first time, at Anandpur Sahib. The Takht asked for an immediate stay or repeal of the Jaagat Jot Sri Guru Granth Sahib Satkar (Amendment) Act, 2026, and for the words ‘bir’, ‘saroop’, and custodian to be rewritten. The government said it could not stay the Act and would get back. The Guru’s book is not a file the Assembly owns.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/no-breakthrough-in-akal-takht-govt-panel-talks-on-sacrilege-law-101796063960997.html",
+        "image": "/media/feats/living-guru.jpg",
+        "imageAlt": "Takht Sri Hazur Sahib, Nanded, where the Guru vested authority in the Granth"
+      },
+      {
+        "id": "amritpal-parliament-duty-2026",
+        "kind": "issue",
+        "date": "2 December 2026",
+        "headline": "The court said Bhai Amritpal Singh belongs in Parliament. He is still in Dibrugarh.",
+        "dek": "Additional Sessions Judge Parinder Singh, Amritsar, held that the Khadoor Sahib MP should not be kept from the House for a whole term because the trial will not end. Duty, not favour. Punjab was told to ask the Speaker to put him on a screen from Dibrugarh Central Jail on 3 December. He has sat in the Lok Sabha once since 2024 — to take the oath. Then the same cell.",
+        "source": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/amritsar/amritpal-singh-deserves-to-attend-parliament-says-amritsar-court-directs-punjab-to-seek-speakers-nod",
+        "image": "/media/jaito-jatha.jpg",
+        "imageAlt": "A Sikh jatha taking blessing at the Akal Takht, about 1924"
+      },
+      {
+        "id": "khara-sahib-reopened-2026",
+        "kind": "pilgrimage",
+        "date": "28 November–2 December 2026",
+        "headline": "Gurdwara Khara Sahib opened. Partition had shut it for eighty years.",
+        "dek": "On 28 November Giani Kuldeep Singh Gargaj reopened Gurdwara Khara Sahib — Patshahi Chhevin, Bhai Ke Mattu, Nowshera Virkan, Gujranwala — nearly eighty years after 1947 shut it. He was there with 2,339 Indian Sikh pilgrims for Guru Nanak’s 557th Parkash. The historic structure was kept. The sangat walked back in. A house closed at Partition is not a museum plaque. It is a door that opened.",
+        "source": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/simply-punjab/as-punjab-assembly-poll-closes-in-sikh-sentiments-cross-border-pilgrimages-acquire-political-undertones/",
+        "image": "/media/gurdwaras/nankana.jpg",
+        "imageAlt": "Gurdwara Janam Asthan, Nankana Sahib, at dusk",
+        "themeIds": ["shrine-control"]
+      },
+      {
+        "id": "akal-takht-geelong-philadelphia-2026",
+        "kind": "institution",
+        "date": "6 December 2026",
+        "headline": "The Akal Takht annulled a poll in Geelong and summoned Philadelphia",
+        "dek": "Gurdwara Sahib Geelong, Australia, held its committee election outside the house, against the Takht’s written order. Giani Kuldeep Singh Gargaj struck the poll and summoned the whole committee to Amritsar within a month. The same week the Takht summoned Gurdwara Philadelphia Sikh Society, Millbourne, after a golak fight in which police entered the Darbar Hall in shoes. The Takht’s writ is not local. The golak is not a prize.",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/akal-takht-orders-annulment-of-geelong-gurdwara-poll/articleshow/136487785.cms",
+        "image": "/media/akal-takht.jpg",
+        "imageAlt": "The Akal Takht and Sri Harmandir Sahib, Amritsar",
+        "themeIds": ["shrine-control"]
+      }
+    ]
+  },
+  {
     "id": "2026-w48",
     "start": "2026-11-23",
     "label": "Week of 23 November 2026",
