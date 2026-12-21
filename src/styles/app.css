@@ -856,6 +856,17 @@ a.card:hover { transform: translateY(-3px); border-color: #d9c49a; }
 }
 .parkash-actions .btn-ghost:hover { background: rgba(255, 250, 241, 0.08); }
 
+.parkash-cover.is-shaheedi .parkash-bg {
+  object-position: center 32%;
+  filter: saturate(1.06) contrast(1.1) brightness(0.78);
+}
+.parkash-cover.is-shaheedi .parkash-shade {
+  background:
+    linear-gradient(180deg, rgba(7, 11, 16, 0.42) 0%, rgba(7, 11, 16, 0.58) 26%, rgba(7, 11, 16, 0.94) 72%, #070b10 100%),
+    radial-gradient(90% 55% at 100% 0%, rgba(154, 42, 28, 0.4), transparent 58%),
+    radial-gradient(70% 50% at 0% 100%, rgba(201, 162, 39, 0.14), transparent 50%);
+}
+
 .kind-news-issue { color: var(--press); border-color: #e4c7bf; background: #fbf4f1; }
 .kind-news-achievement { color: var(--green); border-color: #c5d9cf; background: #f1f7f4; }
 .kind-news-pilgrimage { color: var(--kesari-deep); border-color: #eccbb8; background: #fbf4ee; }

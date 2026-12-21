@@ -3,6 +3,76 @@ import { themeById } from "../data/themes";
 import { esc } from "../lib/html";
 import { asset, href, routes } from "../lib/paths";
 
+export function shaheediCover(): string {
+  return `
+    <section class="parkash-cover is-shaheedi" id="shaheedi">
+      <img class="parkash-bg" src="${asset("/media/gurdwaras/fatehgarh.jpg")}" alt="Gurdwara Fatehgarh Sahib, Sirhind, where the younger Sahibzade were martyred" />
+      <div class="parkash-shade"></div>
+      <div class="wrap parkash-copy">
+        <p class="parkash-kicker">Shaheedi week · 21–28 December 2026</p>
+        <p class="parkash-eyebrow">The Sahibzade</p>
+        <h1>The Sahibzade still stand in the ardas.</h1>
+        <p class="parkash-lede">Sri Guru Gobind Singh Ji emptied Anandpur Sahib on 6 Poh. At the Sarsa the family was cut in the flood. Baba Ajit Singh and Baba Jujhar Singh — eighteen and fourteen — rode out of the garhi at Chamkaur and fell with forty Sikhs. Baba Zorawar Singh, nine, and Baba Fateh Singh, six, were taken with Mata Gujri Ji to Sirhind. They refused Islam. Wazir Khan had them bricked alive. Mata Gujri died the same night in the Thanda Burj. The ardas names all four sons, and their grandmother, every day. This week the Panth walks that map again: Chamkaur, then Fatehgarh Sahib, then Jyoti Sarup.</p>
+        <blockquote class="parkash-strike">Nine years old and six refused a governor’s religion.</blockquote>
+        <div class="parkash-bani">
+          <article>
+            <p class="kicker">Vadde Sahibzade</p>
+            <h2>Baba Ajit Singh</h2>
+            <p>Eighteen. The first sally from the garhi at Chamkaur. A son of Guru Gobind Singh sent out because the siege had no other move. Katalgarh keeps his pyre.</p>
+          </article>
+          <article>
+            <p class="kicker">Vadde Sahibzade</p>
+            <h2>Baba Jujhar Singh</h2>
+            <p>Fourteen. He asked to go after his brother. Guru Gobind Singh sent him. He fell on the same field. The ardas does not rank them. It names both.</p>
+          </article>
+          <article>
+            <p class="kicker">Chhote Sahibzade</p>
+            <h2>Baba Zorawar Singh</h2>
+            <p>Nine. Held in the Thanda Burj with his grandmother, then stood in Wazir Khan’s court. He would not bow. The wall at Fatehgarh Sahib is his charge-sheet.</p>
+          </article>
+          <article>
+            <p class="kicker">Chhote Sahibzade</p>
+            <h2>Baba Fateh Singh</h2>
+            <p>Six. The youngest son of Guru Gobind Singh. He stood with Baba Zorawar Singh and refused the same offer. Banda Singh Bahadur later named the town Fatehgarh — fort of victory — over that refusal.</p>
+          </article>
+        </div>
+        <div class="parkash-charges">
+          <article>
+            <p class="kicker">Sakhi · Anandpur and the Sarsa</p>
+            <h2>The forts emptied</h2>
+            <p>The hill rajas and the Mughal posts had closed on Anandpur Sahib. After a long siege Sri Guru Gobind Singh Ji left the five forts — Anandgarh, Lohgarh, Holgarh, Fatehgarh, Kesgarh — under a promise of safe passage that did not hold. On 6 Poh the Khalsa walked out of a city it had built. The Nishan Sahib came down from a keep. It did not come down from the Panth.</p>
+            <p>At the Sarsa the winter river rose. The family of Guru Gobind Singh was separated in the crossing. Mata Gujri Ji and the two younger Sahibzade were cut from the Guru’s column. Sikh memory holds that the household cook, Gangu, later handed them to the Mughal post. Chamkaur was still ahead for the rest. Sirhind was already waiting for the children.</p>
+          </article>
+          <article>
+            <p class="kicker">Sakhi · Chamkaur</p>
+            <h2>Forty in the garhi</h2>
+            <p>A small mud fort. A Mughal host. Forty Sikhs. Guru Gobind Singh directed the Battle of Chamkaur from that garhi. Baba Ajit Singh rode out first and fell. Baba Jujhar Singh asked for the next sally and fell. Three of the original Panj Pyare — Bhai Himmat Singh, Bhai Mohkam Singh, Bhai Sahib Singh — were spent on the same field. The elder Sahibzade did not die a private death. They died a Khalsa action.</p>
+            <p>Gurdwara Katalgarh Sahib marks their pyre. From Damdama Sahib at Chamkaur, Guru Gobind Singh took the sangat’s hukam and left at night with Bhai Daya Singh, Bhai Dharam Singh, and Bhai Maan Singh. Machhiwara was ahead. The sons were already shaheed. This week, 21–23 December, the jor mela sits on that ground again.</p>
+          </article>
+          <article>
+            <p class="kicker">Sakhi · Thanda Burj</p>
+            <h2>The cold tower</h2>
+            <p>Mata Gujri Ji kept Baba Zorawar Singh and Baba Fateh Singh through flight, capture, and the Thanda Burj at Sirhind. She had already given a husband — Guru Tegh Bahadur — to Delhi’s sword in 1675. In the cold tower she kept two grandsons who were nine and six. The tower is not a footnote. It is where a grandmother held the Khalsa’s children until the court called them.</p>
+            <p>Wazir Khan of Sirhind offered them Islam, land, and a governor’s favour. They refused. The offer was the test. The refusal is why the Panth still tells this sakhi to children — not as a tale of pity, as a constitution. A six-year-old who will not sell the Name is why Fatehgarh Sahib exists.</p>
+          </article>
+          <article>
+            <p class="kicker">Sakhi · Sirhind</p>
+            <h2>The wall, then the fire</h2>
+            <p>Wazir Khan had Baba Zorawar Singh and Baba Fateh Singh bricked alive. That was the method. Fatehgarh Sahib is that wall, raised as a gurdwara on the ground where a Mughal governor murdered children of Guru Gobind Singh’s house. Mata Gujri died the same night. Diwan Todar Mal bought the cremation ground at a price of gold coins stood on edge — a tariff meant to be impossible. Gurdwara Jyoti Sarup stands on that purchase.</p>
+            <p>In 1710 Banda Singh Bahadur took Sirhind, killed Wazir Khan at Chappar Chiri, and named the place Fatehgarh. The town’s name is not a later caption. It is a hukam after a child-murder. Every December the Panth occupies the wall and the pyre. The jor mela is not a fair. It is a yearly return to the crime scene the flag refused to leave.</p>
+          </article>
+        </div>
+        <p class="parkash-close">Chamkaur is filling tonight. Fatehgarh Sahib waits for the 26th. Langar is plain. The siropa is put away. Walk the garhi. Walk the wall. Then say the ardas as if the names still cost something. That is how the Panth keeps the Sahibzade — not as a greeting, as a spine.</p>
+        <div class="hero-actions parkash-actions">
+          <a class="btn btn-primary" href="${href(routes.gurdwara("chamkaur-katalgarh"))}">Chamkaur</a>
+          <a class="btn btn-ghost" href="${href(routes.gurdwara("fatehgarh"))}">Fatehgarh Sahib</a>
+          <a class="btn btn-ghost" href="${href(routes.gurdwara("jyoti-sarup"))}">Jyoti Sarup</a>
+          <a class="btn btn-ghost" href="${href(routes.gurdwara("anandgarh"))}">Anandpur Sahib</a>
+        </div>
+      </div>
+    </section>`;
+}
+
 export function gurpurabCover(): string {
   return `
     <section class="parkash-cover" id="gurpurab">
@@ -141,7 +211,7 @@ export function newsDeskPreview(): string {
 
 export function newsIndexView(): string {
   return `
-    ${gurpurabCover()}
+    ${shaheediCover()}
     ${newsWeeks
       .map(
         (week, index) => `

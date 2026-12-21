@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-w52",
+    "start": "2026-12-21",
+    "label": "Week of 21 December 2026",
+    "kicker": "Shaheedi",
+    "summary": "Chamkaur is this week. Fatehgarh Sahib fills from the 26th. Langar is plain. The siropa is put away. The Satkar Act is still a stalemate. Bhai Amritpal Singh is still in Dibrugarh.",
+    "items": [
+      {
+        "id": "chamkaur-jor-mela-2026",
+        "kind": "pilgrimage",
+        "date": "21–23 December 2026",
+        "headline": "Chamkaur fills for Baba Ajit Singh and Baba Jujhar Singh",
+        "dek": "The Shaheedi jor mela at Chamkaur Sahib is 21, 22 and 23 December — the elder Sahibzade of Guru Gobind Singh, and the forty who held the garhi. Akhand Path begins today. The diwan sits in Bhai Sangat Singh Hall until noon on the 23rd. That morning a nagar kirtan leaves Gurdwara Garhi Sahib. Amrit sanchaar at midday. Katalgarh is the pyre. The ardas names them every day. This week the Panth stands on the field.",
+        "source": "Ajit",
+        "url": "https://ajitjalandhar.com/news/2026/2-punjab-general/5389761",
+        "image": "/media/gurdwaras/chamkaur.jpg",
+        "imageAlt": "Gurdwara Katalgarh Sahib at Chamkaur, the pyre of the elder Sahibzade"
+      },
+      {
+        "id": "fatehgarh-shaheedi-sabha-2026",
+        "kind": "pilgrimage",
+        "date": "26–28 December 2026",
+        "headline": "Fatehgarh Sahib waits for the younger Sahibzade",
+        "dek": "The three-day Shaheedi Sabha at Fatehgarh Sahib is 26–28 December: Baba Zorawar Singh, Baba Fateh Singh, and Mata Gujri Ji. Lakhs are already on the road; the crush intensified from 14 December, the parkash of Baba Fateh Singh. Four thousand police. The wall is the charge-sheet. Jyoti Sarup is the pyre. The Panth is walking back to Sirhind.",
+        "source": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/chandigarh/dgp-reviews-shaheedi-sabha-arrangements-in-fatehgarh-sahib/",
+        "image": "/media/gurdwaras/fatehgarh.jpg",
+        "imageAlt": "Gurdwara Fatehgarh Sahib, Sirhind, during the December gathering"
+      },
+      {
+        "id": "shaheedi-fortnight-langar-2026",
+        "kind": "institution",
+        "date": "15–31 December 2026",
+        "headline": "Langar is plain. The siropa is put away.",
+        "dek": "The SGPC is keeping 15–31 December as a martyrdom fortnight for the Sahibzade of Guru Gobind Singh and for Mata Gujri. Simple food in the langar. No ceremonial siropa at SGPC gurdwaras. Harjinder Singh Dhami asked every committee, including those abroad, to teach the children this history. These days are not for display. They are for the wall.",
+        "source": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/amritsar/sahibzadas-martyrdom-fortnight-to-be-observed-from-december-15/",
+        "image": "/media/feats/langar.jpg",
+        "imageAlt": "Langar being served in a gurdwara"
+      },
+      {
+        "id": "satkar-act-stalemate-dec-2026",
+        "kind": "institution",
+        "date": "14 December 2026",
+        "headline": "The Satkar Act is still a stalemate. The government skipped Kesgarh.",
+        "dek": "The Akal Takht’s expert panel called a meeting at Takht Sri Kesgarh Sahib for 15 December. Punjab’s coordination committee said it could not attend, and asked for an apology and two members replaced. The Takht panel called that delay. It said the Act has still not been stayed, as the Takht ordered on 29 June. The Guru’s book remains a file the Assembly will not put down.",
+        "source": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/punjab/stalemate-between-punjab-govt-akal-takht-deepens-over-anti-sacrilege-law/",
+        "image": "/media/feats/living-guru.jpg",
+        "imageAlt": "Takht Sri Hazur Sahib, Nanded, where the Guru vested authority in the Granth"
+      },
+      {
+        "id": "amritpal-bail-transfer-2026",
+        "kind": "issue",
+        "date": "20 December 2026",
+        "headline": "Bhai Amritpal Singh asked to sit in Parliament. Punjab asked to move the judge.",
+        "dek": "The Khadoor Sahib MP sought interim bail from Dibrugarh to attend the winter session that opens today. On Saturday, when the court was to hear him, Punjab filed to transfer the plea off Additional Sessions Judge Parinder Singh — citing a lack of confidence. The transfer is listed for 21 December. His counsel called it delay until the House rises. An MP. A cell. Another session without him.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-seeks-transfer-of-mp-amritpal-s-interim-bail-plea-to-attend-parliament-101797707085545.html",
+        "image": "/media/jaito-jatha.jpg",
+        "imageAlt": "A Sikh jatha taking blessing at the Akal Takht, about 1924"
+      }
+    ]
+  },
+  {
     "id": "2026-w50",
     "start": "2026-12-07",
     "label": "Week of 7 December 2026",
