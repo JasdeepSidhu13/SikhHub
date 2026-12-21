@@ -1,7 +1,7 @@
 import { media } from "../data/media";
 import { asset, href, routes } from "../lib/paths";
 import { videoPlate } from "./exhibits";
-import { gurpurabCover, newsDeskPreview } from "./news";
+import { shaheediCover, newsDeskPreview } from "./news";
 import { achievementsSpotlight } from "./achievements";
 import { issuesLandingHero } from "./issues";
 import { listenPreview } from "./listen";
@@ -31,7 +31,7 @@ export function homeView(): string {
       </div>
     </section>
 
-    ${gurpurabCover()}
+    ${shaheediCover()}
 
     <section class="section rooms-section">
       <div class="wrap">
